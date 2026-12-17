@@ -1,5 +1,5 @@
 {
   "stryker-config": {
-    "language-version": "Preview"
+    "language-version": "Latest"
   }
 }
