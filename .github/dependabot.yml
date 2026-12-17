@@ -7,6 +7,11 @@ updates:
     - "src/Tests/PureQL.CSharp.Model.Serialization.Tests"
   schedule:
     interval: daily
+  groups:
+    dotnet-tools:
+      patterns:
+        - "dotnet-stryker"
+      group-by: dependency-name
 - package-ecosystem: "github-actions"
   directory: "/"
   schedule:
